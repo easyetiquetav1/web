@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 132 40" width="132" height="40">
+  <rect width="132" height="40" rx="8" fill="#1D4ED8"/>
+  <g transform="translate(12, 8)">
+    <rect x="2" y="2" width="20" height="20" rx="5" fill="#38BDF8"/>
+    <path d="M12 6l5 5h-3v6h-4v-6H7l5-5z" fill="#0F172A"/>
+  </g>
+  <text x="40" y="25" font-family="Inter, Arial, sans-serif" font-weight="800" font-size="15" fill="#FFFFFF">UpSeller</text>
+</svg>
